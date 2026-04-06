@@ -1,0 +1,10 @@
+deep learning neural networks
+information retrieval indexing
+machine learning classification
+natural language processing text mining
+computer vision image recognition
+artificial intelligence optimization
+data mining clustering algorithms
+neural network training optimization
+semantic search academic papers
+text preprocessing tokenization stemming
